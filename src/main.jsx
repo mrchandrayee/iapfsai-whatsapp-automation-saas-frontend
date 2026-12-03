@@ -1,4 +1,5 @@
 import React,{useState} from 'react';
+import { createRoot } from 'react-dom/client';
 import{LayoutDashboard,Inbox,Users,Bot,Workflow,Megaphone,BarChart3,Settings,Search,Bell,Plus,Send,CheckCircle2,ChevronDown,ChevronRight,Menu,MessageCircle,Instagram,Facebook,ShoppingBag,Code2,FileText,Wallet,Webhook,Zap,Clock,PanelLeftClose,CalendarDays,Check,AlertCircle,Eye,Trash2,Activity,Globe2,Server,BookOpen,Building2,Store,Shield,Timer,Mail,UserPlus,Layers,ExternalLink,Play,ShieldCheck,ArrowUpRight,Plug,ClipboardList}from'lucide-react';
 import'./style.css';
 const nav=[['WORKSPACE',[['Overview',LayoutDashboard],['Inbox',Inbox],['Contacts',Users],['Campaigns',Megaphone],['Automation',Workflow],['Templates',FileText],['AI Assistant',Bot],['Analytics',BarChart3]]],['CHANNELS',[['WhatsApp Setup',MessageCircle],['Store Connections',Store]]],['DEVELOPERS',[['API & Webhooks',Code2]]],['ADMIN',[['Vendors',Building2],['Plans & Billing',Wallet],['Team & Permissions',UserPlus],['Platform Settings',Settings]]]];
