@@ -1,38 +1,28 @@
-# IAPFSAI WhatsApp API & Automation Platform — Website Frontend
+# IAPFSAI WhatsApp API & Automation SaaS Dashboard
 
-This is a responsive landing-page/frontend reconstruction of the uploaded 48.8-second reference video.
+Complete dashboard frontend added to the existing React + Vite project.
 
-## Included sections
-- Hero: Launch Your Own WhatsApp API & Automation Platform
-- Feature-rich SaaS / source-code positioning
-- Official Meta WhatsApp Cloud API
-- Embedded Signup & Tech Provider onboarding
-- Unified Inbox for WhatsApp, Instagram and Facebook
-- No-code visual chatbot builder
-- Interactive WhatsApp Flows
-- Drip campaigns and timed follow-ups
-- Interactive templates and multi-agent configuration
-- AI-powered chatbot and payment gateway integration
-- REST APIs and developer documentation
-- Complete source code and MySQL database delivery
-- Source-code-only delivery note
-- FAQ and final CTA
+## Modules
+- Dashboard overview and KPI cards
+- Analytics and channel activity
+- Unified Inbox for WhatsApp, Instagram and Facebook (demo conversations)
+- Contacts
+- Message Templates
+- No-code Chatbot Builder
+- WhatsApp Flows builder
+- Campaign Management
+- Integrations
+- REST API & Webhooks
+- Workspace Settings
 
-## Explicitly excluded
-Shopify and WooCommerce integration screens / sections are not included, per request.
+Shopify and WooCommerce screens are intentionally excluded.
 
 ## Run
-Requires Node.js 18+.
-
 ```bash
 npm install
 npm run dev
-```
-
-Build:
-```bash
 npm run build
 ```
 
-## Important
-This is a frontend-only website/demo. Meta onboarding, WhatsApp messaging, Instagram/Facebook inbox, campaign execution, payment processing, AI responses, APIs and webhooks are not live until implemented in a backend and connected to approved provider accounts. Visual metrics and mock interface panels are illustrative.
+## Demo boundary
+This is a frontend prototype. Records, metrics, statuses and actions use local demo state. No live WhatsApp messages or Meta, Instagram, Facebook, payment or AI integrations are connected. Production requires backend APIs, tenant-aware persistence, Meta app setup, secure credentials, verified webhooks, RBAC and end-to-end testing.
